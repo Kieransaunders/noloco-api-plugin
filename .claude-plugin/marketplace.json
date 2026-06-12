@@ -1,0 +1,17 @@
+{
+  "name": "iconnectit-plugins",
+  "description": "Claude Code plugins from iConnectIT",
+  "owner": {
+    "name": "Kieran (iConnectIT)",
+    "email": "kieran@iconnectit.co.uk"
+  },
+  "plugins": [
+    {
+      "name": "noloco-api",
+      "source": "./",
+      "description": "Work with Noloco's per-app GraphQL data API — schema introspection, CRUD queries and mutations, pagination, and WordPress sync patterns.",
+      "category": "development",
+      "keywords": ["noloco", "graphql", "api", "wordpress", "sync"]
+    }
+  ]
+}
